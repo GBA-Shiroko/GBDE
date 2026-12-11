@@ -1,2 +1,2 @@
-# GBDE
-GBDE News And Version
+# GoreBox Definitive Edition
+GoreBox Definitive Edition Is A Fan Project
